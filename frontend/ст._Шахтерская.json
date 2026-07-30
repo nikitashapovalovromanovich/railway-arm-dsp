@@ -1,0 +1,868 @@
+{
+  "elements": [
+    {
+      "class_name": "StationLabel",
+      "x": 945,
+      "y": 50,
+      "text": "Ст. Шахтерская",
+      "font_size": 24,
+      "padding_x": 20,
+      "padding_y": 10
+    },
+    {
+      "class_name": "ARMLineUpLeft",
+      "x": 514,
+      "y": 364,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "black",
+      "name": "1",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 529.0,
+      "text_y": 380.0
+    },
+    {
+      "class_name": "ARMLineUpRight",
+      "x": 1218,
+      "y": 364,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "black",
+      "name": "4",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 1218.0,
+      "text_y": 381.0
+    },
+    {
+      "class_name": "ARMLineDownRight",
+      "x": 1350,
+      "y": 364,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "black",
+      "name": "2",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 1351.0,
+      "text_y": 349.0
+    },
+    {
+      "class_name": "ARMLineDownRight",
+      "x": 1138,
+      "y": 474,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "black",
+      "name": "6",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 1139.0,
+      "text_y": 457.0
+    },
+    {
+      "class_name": "PathElement",
+      "x": 981,
+      "y": 474,
+      "length": 150,
+      "width": 8,
+      "name": "",
+      "show_name": false,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false
+    },
+    {
+      "class_name": "PathElement",
+      "x": 900,
+      "y": 585,
+      "length": 150,
+      "width": 8,
+      "name": "",
+      "show_name": false,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false
+    },
+    {
+      "class_name": "SingleSignal",
+      "x": 473,
+      "y": 383,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "blue",
+      "name": "М1",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 447.9,
+      "text_y": 383.0
+    },
+    {
+      "class_name": "DoubleSignalMirrored",
+      "x": 687,
+      "y": 234,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": true,
+      "color": "red",
+      "name": "Ч2",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 738.4000000000001,
+      "text_y": 234.0
+    },
+    {
+      "class_name": "DoubleSignal",
+      "x": 278,
+      "y": 381,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "red",
+      "name": "Н",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 225.6,
+      "text_y": 380.0
+    },
+    {
+      "class_name": "DoubleSignalMirrored",
+      "x": 611,
+      "y": 345,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": true,
+      "color": "red",
+      "name": "Ч1",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 662.4000000000001,
+      "text_y": 345.0
+    },
+    {
+      "class_name": "SingleSignal",
+      "x": 1067,
+      "y": 272,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "blue",
+      "name": "М4",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 1041.9,
+      "text_y": 272.0
+    },
+    {
+      "class_name": "SingleSignal",
+      "x": 1147,
+      "y": 384,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "blue",
+      "name": "М6",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 1121.9,
+      "text_y": 384.0
+    },
+    {
+      "class_name": "SingleSignal",
+      "x": 1067,
+      "y": 493,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "blue",
+      "name": "М8",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 1041.9,
+      "text_y": 493.0
+    },
+    {
+      "class_name": "SingleSignal",
+      "x": 986,
+      "y": 604,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "blue",
+      "name": "М10",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 960.9,
+      "text_y": 604.0
+    },
+    {
+      "class_name": "SingleSignalMirrored",
+      "x": 1390,
+      "y": 345,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": true,
+      "color": "blue",
+      "name": "М2",
+      "show_name": true,
+      "hide_line": false,
+      "text_x": 1415.1,
+      "text_y": 345.0
+    },
+    {
+      "class_name": "PathElement",
+      "x": 1477,
+      "y": 364,
+      "length": 150,
+      "width": 8,
+      "name": "",
+      "show_name": false,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false
+    },
+    {
+      "class_name": "PathElement",
+      "x": 866,
+      "y": 253,
+      "length": 380,
+      "width": 8,
+      "name": "2П",
+      "show_name": true,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false
+    },
+    {
+      "class_name": "PathElement",
+      "x": 866,
+      "y": 364,
+      "length": 540,
+      "width": 8,
+      "name": "1П",
+      "show_name": true,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false
+    },
+    {
+      "class_name": "BufferStop",
+      "x": 905,
+      "y": 474,
+      "direction": "left",
+      "length": 270,
+      "line_width": 8,
+      "name": "2Т",
+      "show_name": true
+    },
+    {
+      "class_name": "BufferStop",
+      "x": 825,
+      "y": 585,
+      "direction": "left",
+      "length": 170,
+      "line_width": 8,
+      "name": "3Т",
+      "show_name": true
+    },
+    {
+      "class_name": "BufferStopMirrored",
+      "x": 1554,
+      "y": 364,
+      "direction": "right",
+      "length": 150,
+      "line_width": 8,
+      "name": "1Т",
+      "show_name": true
+    },
+    {
+      "class_name": "TextLabel",
+      "x": 572,
+      "y": 532,
+      "text": "Депо",
+      "font_size": 20,
+      "text_color": "white"
+    },
+    {
+      "class_name": "ClockWidget",
+      "x": 82,
+      "y": 57,
+      "font_size": 18,
+      "show_seconds": true,
+      "show_date": true,
+      "text_color": "white"
+    },
+    {
+      "class_name": "ARMLineDownRightNoLine",
+      "x": 625,
+      "y": 253,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "black",
+      "name": "",
+      "show_name": false,
+      "hide_line": false,
+      "text_x": null,
+      "text_y": null
+    },
+    {
+      "class_name": "ARMLineDownLeftNoLine",
+      "x": 1107,
+      "y": 253,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "black",
+      "name": "",
+      "show_name": false,
+      "hide_line": false,
+      "text_x": null,
+      "text_y": null
+    },
+    {
+      "class_name": "ARMLineUpLeftNoLine",
+      "x": 1027,
+      "y": 585,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "black",
+      "name": "",
+      "show_name": false,
+      "hide_line": false,
+      "text_x": null,
+      "text_y": null
+    },
+    {
+      "class_name": "ARMLineUpLeftNoLine",
+      "x": 1240,
+      "y": 474,
+      "length": 50,
+      "width": 8,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false,
+      "mirrored": false,
+      "color": "black",
+      "name": "",
+      "show_name": false,
+      "hide_line": false,
+      "text_x": null,
+      "text_y": null
+    },
+    {
+      "class_name": "PathElement",
+      "x": 165,
+      "y": 364,
+      "length": 150,
+      "width": 8,
+      "name": "",
+      "show_name": false,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false
+    },
+    {
+      "class_name": "PathElement",
+      "x": 352,
+      "y": 364,
+      "length": 220,
+      "width": 8,
+      "name": "",
+      "show_name": false,
+      "outline_color": "white",
+      "fill_color": "black",
+      "flip_horizontal": false,
+      "flip_vertical": false
+    }
+  ],
+  "sections": [
+    {
+      "class_name": "Section",
+      "name": "1 СП",
+      "elements": [
+        1,
+        24
+      ],
+      "color_state": 0,
+      "fill_color": "black",
+      "visible": true,
+      "text_x": 492.5,
+      "text_y": 347.0
+    },
+    {
+      "class_name": "Section",
+      "name": "2 - 4СП",
+      "elements": [
+        25,
+        2,
+        3
+      ],
+      "color_state": 0,
+      "fill_color": "black",
+      "visible": true,
+      "text_x": 1268.0,
+      "text_y": 347.0
+    },
+    {
+      "class_name": "Section",
+      "name": "6 СП",
+      "elements": [
+        27,
+        4,
+        26
+      ],
+      "color_state": 0,
+      "fill_color": "black",
+      "visible": true,
+      "text_x": 1217.0,
+      "text_y": 457.0
+    }
+  ],
+  "train_signal_colors": {
+    "Н": "red",
+    "Ч1": "red",
+    "Ч2": "red"
+  },
+  "train_signal_bindings": {
+    "Н": 9,
+    "Ч1": 10,
+    "Ч2": 8
+  },
+  "invite_signal_bindings": {
+    "Н": 9,
+    "Ч1": 10,
+    "Ч2": 8
+  },
+  "shunting_signal_colors": {
+    "М1": "blue",
+    "М2": "blue",
+    "М4": "blue",
+    "М6": "blue",
+    "М8": "blue",
+    "М10": "blue",
+    "Ч1": "red",
+    "Ч2": "red"
+  },
+  "shunting_signal_bindings": {
+    "М1": 7,
+    "М2": 15,
+    "М4": 11,
+    "М6": 12,
+    "М8": 13,
+    "М10": 14,
+    "Ч1": 10,
+    "Ч2": 8
+  },
+  "all_signal_colors": {
+    "signal_7": "blue",
+    "signal_8": "red",
+    "signal_9": "red",
+    "signal_10": "red",
+    "signal_11": "blue",
+    "signal_12": "blue",
+    "signal_13": "blue",
+    "signal_14": "blue",
+    "signal_15": "blue"
+  },
+  "arrow_bindings": {
+    "1": 1,
+    "2": 3,
+    "4": 2,
+    "6": 4
+  },
+  "arrow_states": {
+    "1": {
+      "state": "minus"
+    },
+    "2": {
+      "state": "minus"
+    },
+    "4": {
+      "state": "minus"
+    },
+    "6": {
+      "state": "minus"
+    }
+  },
+  "routes": [
+    {
+      "name": "Стрелка 1 в minus -> 1",
+      "route_id": "R_1_1_minus_0_140716298239104",
+      "arrow_number": "1",
+      "arrow_position": "minus",
+      "paths": [],
+      "section": 0,
+      "end_button": "1",
+      "priority": 10
+    },
+    {
+      "name": "Стрелка 1 в plus -> 1",
+      "route_id": "R_1_1_plus_1_140716298239104",
+      "arrow_number": "1",
+      "arrow_position": "plus",
+      "paths": [],
+      "section": 0,
+      "end_button": "1",
+      "priority": 10
+    },
+    {
+      "name": "Стрелка 6 в minus -> 6",
+      "route_id": "R_6_6_minus_2_140716088524184",
+      "arrow_number": "6",
+      "arrow_position": "minus",
+      "paths": [],
+      "section": 2,
+      "end_button": "6",
+      "priority": 10
+    },
+    {
+      "name": "Стрелка 6 в plus -> 6",
+      "route_id": "R_6_6_plus_3_140716088524184",
+      "arrow_number": "6",
+      "arrow_position": "plus",
+      "paths": [],
+      "section": 2,
+      "end_button": "6",
+      "priority": 10
+    },
+    {
+      "name": "Стрелка 4 в minus -> 2-4",
+      "route_id": "R_2-4_4_minus_4_1885653475184",
+      "arrow_number": "4",
+      "arrow_position": "minus",
+      "paths": [],
+      "section": 1,
+      "end_button": "2-4",
+      "priority": 10
+    },
+    {
+      "name": "Стрелка 4 в plus -> 2-4",
+      "route_id": "R_2-4_4_plus_5_1885653475184",
+      "arrow_number": "4",
+      "arrow_position": "plus",
+      "paths": [],
+      "section": 1,
+      "end_button": "2-4",
+      "priority": 10
+    },
+    {
+      "name": "Стрелка 2 в plus -> 2-4",
+      "route_id": "R_2-4_2_plus_6_2216955846512",
+      "arrow_number": "2",
+      "arrow_position": "plus",
+      "paths": [],
+      "section": 1,
+      "end_button": "2-4",
+      "priority": 10
+    },
+    {
+      "name": "Стрелка 2 в minus -> 2-4",
+      "route_id": "R_2-4_2_minus_7_2216955846512",
+      "arrow_number": "2",
+      "arrow_position": "minus",
+      "paths": [],
+      "section": 1,
+      "end_button": "2-4",
+      "priority": 10
+    }
+  ],
+  "full_routes": [
+    {
+      "name": "Полный 1(МИНУС), elem_1220306696528(МИНУС) -> 1",
+      "route_id": "FR_1_0_1220306813504",
+      "arrows": [
+        {
+          "arrow_number": "1",
+          "arrow_position": "minus",
+          "element_name": "1",
+          "element_type": "arrow",
+          "element_idx": null,
+          "section": null
+        },
+        {
+          "arrow_number": "elem_1220306696528",
+          "arrow_position": "minus",
+          "element_name": "elem_1220306696528",
+          "element_type": "arrow",
+          "element_idx": 24,
+          "section": null
+        }
+      ],
+      "paths": [
+        29,
+        17
+      ],
+      "end_button": "1"
+    },
+    {
+      "name": "Полный 1(ПЛЮС) -> 1",
+      "route_id": "FR_1_1_1220295195456",
+      "arrows": [
+        {
+          "arrow_number": "1",
+          "arrow_position": "plus",
+          "element_name": "1",
+          "element_type": "arrow",
+          "element_idx": null,
+          "section": null
+        }
+      ],
+      "paths": [
+        29,
+        18
+      ],
+      "end_button": "1"
+    },
+    {
+      "name": "Полный 4(ПЛЮС), 2(ПЛЮС) -> 2-4",
+      "route_id": "FR_2-4_2_1220295245472",
+      "arrows": [
+        {
+          "arrow_number": "4",
+          "arrow_position": "plus",
+          "element_name": "4",
+          "element_type": "arrow",
+          "element_idx": null,
+          "section": null
+        },
+        {
+          "arrow_number": "2",
+          "arrow_position": "plus",
+          "element_name": "2",
+          "element_type": "arrow",
+          "element_idx": 3,
+          "section": null
+        }
+      ],
+      "paths": [
+        16
+      ],
+      "end_button": "2-4"
+    },
+    {
+      "name": "Полный 2(ПЛЮС), 4(МИНУС), elem_1220306732304(МИНУС) -> 2-4",
+      "route_id": "FR_2-4_3_1220295128624",
+      "arrows": [
+        {
+          "arrow_number": "2",
+          "arrow_position": "plus",
+          "element_name": "2",
+          "element_type": "arrow",
+          "element_idx": 3,
+          "section": null
+        },
+        {
+          "arrow_number": "4",
+          "arrow_position": "minus",
+          "element_name": "4",
+          "element_type": "arrow",
+          "element_idx": null,
+          "section": null
+        },
+        {
+          "arrow_number": "elem_1220306732304",
+          "arrow_position": "minus",
+          "element_name": "elem_1220306732304",
+          "element_type": "arrow",
+          "element_idx": 25,
+          "section": null
+        }
+      ],
+      "paths": [
+        16
+      ],
+      "end_button": "2-4"
+    },
+    {
+      "name": "Полный пути -> НАП",
+      "route_id": "FR_НАП_4_1220295195568",
+      "arrows": [],
+      "paths": [
+        29
+      ],
+      "end_button": "НАП"
+    },
+    {
+      "name": "Полный 2(МИНУС), elem_1921840424848(МИНУС), 6(ПЛЮС) -> 6",
+      "route_id": "FR_6_5_1921820667568",
+      "arrows": [
+        {
+          "arrow_number": "2",
+          "arrow_position": "minus",
+          "element_name": "2",
+          "element_type": "arrow",
+          "element_idx": 3,
+          "section": null
+        },
+        {
+          "arrow_number": "elem_1921840424848",
+          "arrow_position": "minus",
+          "element_name": "elem_1921840424848",
+          "element_type": "arrow",
+          "element_idx": 27,
+          "section": null
+        },
+        {
+          "arrow_number": "6",
+          "arrow_position": "plus",
+          "element_name": "6",
+          "element_type": "arrow",
+          "element_idx": 4,
+          "section": null
+        }
+      ],
+      "paths": [
+        16,
+        5
+      ],
+      "end_button": "6"
+    },
+    {
+      "name": "Полный 2(МИНУС), elem_1921840424848(МИНУС), 6(МИНУС), elem_1921840421840(МИНУС) -> 6",
+      "route_id": "FR_6_6_1921820926256",
+      "arrows": [
+        {
+          "arrow_number": "2",
+          "arrow_position": "minus",
+          "element_name": "2",
+          "element_type": "arrow",
+          "element_idx": 3,
+          "section": null
+        },
+        {
+          "arrow_number": "elem_1921840424848",
+          "arrow_position": "minus",
+          "element_name": "elem_1921840424848",
+          "element_type": "arrow",
+          "element_idx": 27,
+          "section": null
+        },
+        {
+          "arrow_number": "6",
+          "arrow_position": "minus",
+          "element_name": "6",
+          "element_type": "arrow",
+          "element_idx": 4,
+          "section": null
+        },
+        {
+          "arrow_number": "elem_1921840421840",
+          "arrow_position": "minus",
+          "element_name": "elem_1921840421840",
+          "element_type": "arrow",
+          "element_idx": 26,
+          "section": null
+        }
+      ],
+      "paths": [
+        16,
+        6
+      ],
+      "end_button": "6"
+    }
+  ],
+  "next_arrow_pos": {
+    "x": 200,
+    "y": 200
+  },
+  "next_path_pos": {
+    "x": 800,
+    "y": 500
+  },
+  "next_signal_pos": {
+    "x": 1000,
+    "y": 200
+  },
+  "next_station_pos": {
+    "x": 500,
+    "y": 300
+  },
+  "next_buffer_pos": {
+    "x": 700,
+    "y": 400
+  },
+  "next_text_pos": {
+    "x": 600,
+    "y": 200
+  },
+  "version": "2.0"
+}

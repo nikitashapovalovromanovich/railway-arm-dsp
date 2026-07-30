@@ -1,0 +1,158 @@
+{
+    "1VK": {
+        "SensorPlus": false,
+        "SensorMinus": true,
+        "IsMoving": false,
+        "NoControl": false,
+        "MovementTime": 3.5,
+        "IsLocked": false,
+        "IsOccupied": false
+    },
+    "4VK": {
+        "SensorPlus": false,
+        "SensorMinus": true,
+        "IsMoving": false,
+        "NoControl": false,
+        "MovementTime": 3.5,
+        "IsLocked": false,
+        "IsOccupied": false
+    },
+    "2VK": {
+        "SensorPlus": false,
+        "SensorMinus": true,
+        "IsMoving": false,
+        "NoControl": false,
+        "MovementTime": 3.5,
+        "IsLocked": false,
+        "IsOccupied": false
+    },
+    "6VK": {
+        "SensorPlus": false,
+        "SensorMinus": true,
+        "IsMoving": false,
+        "NoControl": false,
+        "MovementTime": 4.0,
+        "IsLocked": false,
+        "IsOccupied": false
+    },
+    "N": {
+        "IsStop": true,
+        "IsOpen": false,
+        "IsRouteSelected": false,
+        "SignalDelay": 0.5
+    },
+    "CH1": {
+        "IsStop": true,
+        "IsOpen": false,
+        "IsRouteSelected": false,
+        "SignalDelay": 0.5
+    },
+    "CH2": {
+        "IsStop": true,
+        "IsOpen": false,
+        "IsRouteSelected": false,
+        "SignalDelay": 0.5
+    },
+    "M1": {
+        "IsOpen": false,
+        "IsLocked": false,
+        "IsShuntingActive": false,
+        "IsCallOnActive": false,
+        "WhiteActive": false,
+        "BlueActive": false,
+        "SignalDelay": 0.5
+    },
+    "M2": {
+        "IsOpen": false,
+        "IsLocked": false,
+        "IsShuntingActive": false,
+        "IsCallOnActive": false,
+        "WhiteActive": false,
+        "BlueActive": false,
+        "SignalDelay": 0.5
+    },
+    "M4": {
+        "IsOpen": false,
+        "IsLocked": false,
+        "IsShuntingActive": false,
+        "IsCallOnActive": false,
+        "WhiteActive": false,
+        "BlueActive": false,
+        "SignalDelay": 0.5
+    },
+    "M6": {
+        "IsOpen": false,
+        "IsLocked": false,
+        "IsShuntingActive": false,
+        "IsCallOnActive": false,
+        "WhiteActive": false,
+        "BlueActive": false,
+        "SignalDelay": 0.5
+    },
+    "M8": {
+        "IsOpen": false,
+        "IsLocked": false,
+        "IsShuntingActive": false,
+        "IsCallOnActive": false,
+        "WhiteActive": false,
+        "BlueActive": false,
+        "SignalDelay": 0.5
+    },
+    "M10": {
+        "IsOpen": false,
+        "IsLocked": false,
+        "IsShuntingActive": false,
+        "IsCallOnActive": false,
+        "WhiteActive": false,
+        "BlueActive": false,
+        "SignalDelay": 0.5
+    },
+    "T1": {
+        "IsOccupied": false,
+        "IsLocked": false,
+        "IsSelectedForRelease": false,
+        "prev_occupied": false
+    },
+    "T2": {
+        "IsOccupied": false,
+        "IsLocked": false,
+        "IsSelectedForRelease": false,
+        "prev_occupied": false
+    },
+    "T3": {
+        "IsOccupied": false,
+        "IsLocked": false,
+        "IsSelectedForRelease": false,
+        "prev_occupied": false
+    },
+    "SAP": {
+        "IsOccupied": false,
+        "IsLocked": false,
+        "IsSelectedForRelease": false,
+        "prev_occupied": false
+    },
+    "NAP": {
+        "IsOccupied": false,
+        "IsLocked": false,
+        "IsSelectedForRelease": false,
+        "prev_occupied": false
+    },
+    "TS1": {
+        "IsOccupied": false,
+        "IsLocked": false,
+        "IsSelectedForRelease": false,
+        "prev_occupied": false
+    },
+    "TS2": {
+        "IsOccupied": false,
+        "IsLocked": false,
+        "IsSelectedForRelease": false,
+        "prev_occupied": false
+    },
+    "TS3": {
+        "IsOccupied": false,
+        "IsLocked": false,
+        "IsSelectedForRelease": false,
+        "prev_occupied": false
+    }
+}

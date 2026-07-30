@@ -1,0 +1,156 @@
+{
+  "timestamp": "2026-06-25T18:19:34.034197",
+  "server_was_running": true,
+  "server_started": true,
+  "server_session_id": "4029abe7-90d5-4f8f-8038-b8765a8c87bd",
+  "arrow_states": {
+    "1": {
+      "state": "plus",
+      "controls_disabled": true
+    },
+    "2": {
+      "state": "plus",
+      "controls_disabled": false
+    },
+    "4": {
+      "state": "plus",
+      "controls_disabled": false
+    },
+    "6": {
+      "state": "minus",
+      "controls_disabled": false
+    }
+  },
+  "train_signal_colors": {
+    "Н": "green",
+    "Ч1": "black",
+    "Ч2": "red"
+  },
+  "shunting_signal_colors": {
+    "М1": "black",
+    "М2": "black",
+    "М4": "blue",
+    "М6": "white",
+    "М8": "blue",
+    "М10": "blue"
+  },
+  "signal_colors": {
+    "М1": "black",
+    "Ч2": "red",
+    "Н": "green",
+    "Ч1": "black",
+    "М4": "blue",
+    "М6": "white",
+    "М8": "blue",
+    "М10": "blue",
+    "М2": "black"
+  },
+  "path_colors": {
+    "2П": "black",
+    "2П_text": "white",
+    "1П": "#FFD700",
+    "1П_text": "white"
+  },
+  "section_colors": {
+    "1 СП": "white",
+    "1 СП_fill": "black",
+    "2 - 4СП": "white",
+    "2 - 4СП_fill": "black",
+    "6 СП": "white",
+    "6 СП_fill": "black"
+  },
+  "active_routes": [],
+  "full_active_routes": [
+    {
+      "end_button": "1",
+      "route_id": "FR_1_1_1220295195456",
+      "color": "#FFD700"
+    },
+    {
+      "end_button": "2-4",
+      "route_id": "FR_2-4_2_1220295245472",
+      "color": "#FFD700"
+    }
+  ],
+  "device_states": {
+    "M1": {
+      "IsOpen": false,
+      "IsLocked": false,
+      "IsShuntingActive": false,
+      "IsCallOnActive": false,
+      "WhiteActive": false,
+      "BlueActive": false,
+      "SignalDelay": 0.5
+    },
+    "M2": {
+      "IsOpen": false,
+      "IsLocked": false,
+      "IsShuntingActive": false,
+      "IsCallOnActive": false,
+      "WhiteActive": false,
+      "BlueActive": false,
+      "SignalDelay": 0.5
+    },
+    "M4": {
+      "IsOpen": false,
+      "IsLocked": false,
+      "IsShuntingActive": false,
+      "IsCallOnActive": false,
+      "WhiteActive": false,
+      "BlueActive": false,
+      "SignalDelay": 0.5
+    },
+    "M6": {
+      "IsOpen": false,
+      "IsLocked": false,
+      "IsShuntingActive": false,
+      "IsCallOnActive": false,
+      "WhiteActive": false,
+      "BlueActive": false,
+      "SignalDelay": 0.5
+    },
+    "M8": {
+      "IsOpen": false,
+      "IsLocked": false,
+      "IsShuntingActive": false,
+      "IsCallOnActive": false,
+      "WhiteActive": false,
+      "BlueActive": false,
+      "SignalDelay": 0.5
+    },
+    "M10": {
+      "IsOpen": false,
+      "IsLocked": false,
+      "IsShuntingActive": false,
+      "IsCallOnActive": false,
+      "WhiteActive": false,
+      "BlueActive": false,
+      "SignalDelay": 0.5
+    }
+  },
+  "no_control_arrows": [],
+  "moving_arrows": [],
+  "signal_bindings": {
+    "train_Н": "Н",
+    "train_Ч1": "Ч1",
+    "train_Ч2": "Ч2",
+    "shunting_М1": "М1",
+    "shunting_М2": "М2",
+    "shunting_М4": "М4",
+    "shunting_М6": "М6",
+    "shunting_М8": "М8",
+    "shunting_М10": "М10",
+    "shunting_Ч1": "Ч1",
+    "shunting_Ч2": "Ч2"
+  },
+  "lock_info": {
+    "route_id": "FR_2-4_2",
+    "route_name": "Полный 4(ПЛЮС), 2(ПЛЮС) -> 2-4",
+    "group_id": "GROUP_2-4_MAIN",
+    "locked_switches": [
+      "1",
+      "2",
+      "4"
+    ]
+  }
+}
